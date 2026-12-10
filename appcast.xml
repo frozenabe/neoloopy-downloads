@@ -5,17 +5,39 @@
     <description>Most recent neoloopy updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.13.1</title>
-      <sparkle:version>68</sparkle:version>
-      <sparkle:shortVersionString>3.13.1</sparkle:shortVersionString>
-      <pubDate>Fri, 20 Nov 2026 06:14:48 -0000</pubDate>
-      <description><![CDATA[<ul>
-<li>The model-list expand control stays visible on narrow iPhone screens.</li>
-<li>Tapping Engage shows loading feedback immediately and prevents a second tap from opening another selection dialog.</li>
-<li>Edit and Move share a row in the Dynamics node menu. Tap Move to reveal the direction arrows above it.</li>
-<li>Tapping outside a node title dismisses the editor immediately while the save finishes.</li>
+      <title>Version 3.14.0</title>
+      <sparkle:version>69</sparkle:version>
+      <sparkle:shortVersionString>3.14.0</sparkle:shortVersionString>
+      <pubDate>Thu, 10 Dec 2026 06:35:26 -0000</pubDate>
+      <description><![CDATA[<h1>neoloopy 3.14.0 (build 69)</h1>
+<p>Turn any folder of your material into a reviewed, searchable map on your Mac, free and without an account, and give your organization a private AI search that answers from its own documents, on its own machines, cited to the exact passage. Everything in 3.13.1 still applies.</p>
+<h2>Scope</h2>
+<ul>
+<li><strong>macOS, iOS and Android.</strong> The macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app, and the Android app as a direct <code>.apk</code>. Windows and Linux builds stay at 3.5.0.</li>
+<li><strong>The folder vault runs on macOS</strong>, where the app and the embedded CLI and MCP server share it.</li>
+</ul>
+<h2>Folder vault: your material as a map you can trust (free)</h2>
+<ul>
+<li><strong>Point neoloopy at a folder.</strong> It creates one vault for that folder and builds a map, a search index and a graph of every folder and file in it, on your Mac. No language model, no account and no network are involved, and the same folder always builds the same graph.</li>
+<li><strong>You review every node.</strong> Each node starts as a draft that looks different from a confirmed one. Open its source, then confirm it, correct it or remove it, one node at a time or all at once. Files neoloopy cannot read are listed with the reason, and you can describe them yourself.</li>
+<li><strong>Your originals are never touched.</strong> neoloopy writes only inside the vault. It never rewrites, moves or deletes an original, and deleting the vault returns the folder to how it was. When an original changes or disappears, only the part that depended on it returns to review.</li>
+<li><strong>Every reviewed state is kept.</strong> Compare settled states and recover an earlier one.</li>
+<li><strong>Models that cite their sources.</strong> An agent you choose searches the graph through the CLI or MCP server and builds neoloopy models and Graphs that cite the nodes they rest on. Building on a part you have not reviewed asks for your consent first, and those elements stay marked until you settle them. You can add and remove sources on any model or Graph yourself, and every citation leads back to the file, page, table cell or quoted passage it came from.</li>
+<li><strong>Keyword search over the whole folder</strong> is free, and every result says when it rests on unreviewed drafts. Before a model leaves your Mac as a publication, neoloopy checks what it cites and asks you to confirm.</li>
+<li><strong>Sharing a folder vault with a team</strong> is in a limited pilot.</li>
+</ul>
+<h2>Private AI search for organizations (Commercial)</h2>
+<ul>
+<li><strong>On-device semantic search and reranking.</strong> Register embedding and reranking models once, and every search (recall, retrieval, the index and the folder vault's search) ranks by meaning on your own machine. Nothing is sent anywhere.</li>
+<li><strong>Cited answers from your documents.</strong> Ask a question of your organization's material and get an answer built only from what it says, every claim cited to the exact passage it came from, including PDFs.</li>
+<li><strong>Know what is running.</strong> One command reports and verifies the on-device models.</li>
+<li>Without a Commercial license every search keeps working on the keyword index, and nothing you already built changes.</li>
+</ul>
+<h2>CLI and MCP server</h2>
+<ul>
+<li>New folder vault commands for designating a folder, building and reviewing its graph, searching it, citing nodes from models and checking a model before it is published; the owner's decisions stay with the owner. <code>neoloopy --version</code> reports 3.14.0.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.13.1/neoloopy-macos.zip" sparkle:edSignature="LdNnTtKIUza027lwzVXoxlC8TWMemE5/xEEGpMooR21UVr+QVBL3Mskx4V/2Q0GoqD6vm8nhzkO9Pn9cNkRSDg==" sparkle:os="macos" length="103566173" type="application/octet-stream"/>
+      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.14.0/neoloopy-macos.zip" sparkle:edSignature="CDafdFIzvOPJAApht36qy5NzjfvjCY+MQZuujSTMYOgqzLUsfTPRJHnGmVBAxUeQBk90wX0VI/iwJoXjmU8JDA==" sparkle:os="macos" length="106935516" type="application/octet-stream"/>
     </item>
     <item>
       <title>Version 3.5.0</title>
