@@ -5,18 +5,54 @@
     <description>Most recent neoloopy updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.15.1</title>
-      <sparkle:version>71</sparkle:version>
-      <sparkle:shortVersionString>3.15.1</sparkle:shortVersionString>
-      <pubDate>Sat, 19 Dec 2026 15:18:40 -0000</pubDate>
-      <description><![CDATA[<h1>neoloopy 3.15.1 (build 71)</h1>
-<h2>Folder Vault on macOS</h2>
+      <title>Version 3.16.0</title>
+      <sparkle:version>74</sparkle:version>
+      <sparkle:shortVersionString>3.16.0</sparkle:shortVersionString>
+      <pubDate>Tue, 22 Dec 2026 05:16:57 -0000</pubDate>
+      <description><![CDATA[<h1>neoloopy 3.16.0 (build 74)</h1>
+<p>Game Theory comes to neoloopy on Mac, iPhone and iPad, and folder sharing becomes a one-time send.</p>
+<h2>Scope</h2>
 <ul>
-<li>A document search with <code>retrieve</code> can now return the file’s reviewed notes and those of its parent folders, even when the notes use different words.</li>
-<li>The command line and MCP distinguish source passages, owner statements and draft status. Open the Folder Vault itself to see this context.</li>
-<li>Searches limited to a specific folder or document keep that scope. If a file changes, refresh the folder before relying on its notes.</li>
+<li><strong>macOS, iOS and Android.</strong> The macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, and the Android app as a direct <code>.apk</code>. Windows and Linux builds stay at 3.5.0.</li>
+<li><strong>Game Theory is on Mac, iPhone and iPad</strong>, not on Android.</li>
+<li><strong>The folder vault is in the Mac app only</strong>, not on iPhone, iPad or Android.</li>
+</ul>
+<h2>Game Theory on Mac, iPhone and iPad</h2>
+<ul>
+<li><strong>Two players who choose at the same time</strong>, each with 2 to 8 actions. You enter what every outcome is worth to each player. neoloopy checks every outcome and shows the pure equilibria, best responses, strictly dominated actions, a Pareto comparison and, when each player has two actions, the mixed equilibria as exact fractions.</li>
+<li><strong>Start from + (New model) → Game Theory</strong>, with a blank game or an example: Shared capacity, Matching pennies, Coordination or Equal payoffs.</li>
+<li><strong>Ask What if…?</strong> An alternative changes one payoff or adds a bonus or penalty, and the baseline stays as it was. Compare with baseline shows both analyses side by side.</li>
+<li><strong>Games live in a vault you keep local-only</strong>, with their history, on your device. That vault cannot use Sync or Teams.</li>
+<li>No Commercial license and no account are needed. The payoffs are your assumptions: an equilibrium does not predict what people will do.</li>
+</ul>
+<h2>Folder sharing is now a one-time send</h2>
+<p>For teams in the folder sharing pilot.</p>
+<ul>
+<li>You choose folders and files to expose to your team and confirm once. The people in the team at that moment are sent a read-only copy. Nothing leaves your computer before you confirm.</li>
+<li>What you send cannot be taken back. People keep what they were sent, even if you later take it out or stop sharing. When you take something out, their neoloopy removes it from their copy the next time it fetches, but that is a courtesy, not a guarantee.</li>
+<li>Someone who joins the team after a send gets nothing until you send again. Sharing names them, and the next confirmation shows who is sent it for the first time.</li>
+<li>A file you add to an exposed folder waits for your next send. Sharing lists it as not sent yet.</li>
+<li>There are no settings per person and no separate setting for a person's agents any more. Anything you had set to "Person only, not their agents" now counts as sent to that person, and their agents can read it after their next fetch.</li>
+<li>The first time you open Sharing after updating, it shows what each person was already sent under your earlier rules. Something only some people could see is not exposed to the whole team: Sharing says who still has it, and it stops being sent when you next send.</li>
+<li>"Who was sent what" keeps a record of every send.</li>
+</ul>
+<h2>PDF headings</h2>
+<ul>
+<li>When a folder vault reads a PDF, section headings are right more often. An address or a numbered step is no longer taken for the heading of the pages after it.</li>
+<li>A cited PDF passage still shows its page, not a section name.</li>
+</ul>
+<h2>Folder vault in a small window</h2>
+<ul>
+<li>The Review, Outline and Source panes now scroll to their end in a short window, so their last buttons and rows can be reached.</li>
+<li>Tab finishes one pane before moving to the next, and the graph's zoom buttons and legend stay in view.</li>
+</ul>
+<h2>CLI and MCP server on Mac</h2>
+<ul>
+<li>The <code>game-*</code> commands do in the CLI and MCP server what the app does. Start with <code>game-status</code>: it says whether this build can solve games and whether the vault can hold them. No command makes a vault local-only or syncs a game.</li>
+<li>The MCP server answers a request larger than 64 MiB, or one that is not valid UTF-8, with an error and does not run it.</li>
+<li><code>neoloopy --version</code> reports 3.16.0.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.15.1/neoloopy-macos.zip" sparkle:edSignature="riD22wisrI1EUmdTYUlzfELhZ1aCcy33NSDy527XUIkvDpsOLgCpoIf6hrAEA+YfO5Vh52D2ZdKoyC3rMvZCCw==" sparkle:os="macos" length="106109432" type="application/octet-stream"/>
+      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.16.0/neoloopy-macos.zip" sparkle:edSignature="DdA7Y+GHxuDxUh5/4Cuw4ffeDbCbpBLP12epsOD92l97xfC3vvwtHqj830Izgt4AptufxQbhoRX+dLe+eKNRAw==" sparkle:os="macos" length="107561692" type="application/octet-stream"/>
     </item>
     <item>
       <title>Version 3.5.0</title>
