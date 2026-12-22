@@ -10,7 +10,7 @@
       <sparkle:shortVersionString>3.16.0</sparkle:shortVersionString>
       <pubDate>Tue, 22 Dec 2026 05:16:57 -0000</pubDate>
       <description><![CDATA[<h1>neoloopy 3.16.0 (build 74)</h1>
-<p>Game Theory comes to neoloopy on Mac, iPhone and iPad, and folder sharing becomes a one-time send.</p>
+<p>Game Theory comes to neoloopy on Mac, iPhone and iPad.</p>
 <h2>Scope</h2>
 <ul>
 <li><strong>macOS, iOS and Android.</strong> The macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, and the Android app as a direct <code>.apk</code>. Windows and Linux builds stay at 3.5.0.</li>
@@ -24,17 +24,6 @@
 <li><strong>Ask What if…?</strong> An alternative changes one payoff or adds a bonus or penalty, and the baseline stays as it was. Compare with baseline shows both analyses side by side.</li>
 <li><strong>Games live in a vault you keep local-only</strong>, with their history, on your device. That vault cannot use Sync or Teams.</li>
 <li>No Commercial license and no account are needed. The payoffs are your assumptions: an equilibrium does not predict what people will do.</li>
-</ul>
-<h2>Folder sharing is now a one-time send</h2>
-<p>For teams in the folder sharing pilot.</p>
-<ul>
-<li>You choose folders and files to expose to your team and confirm once. The people in the team at that moment are sent a read-only copy. Nothing leaves your computer before you confirm.</li>
-<li>What you send cannot be taken back. People keep what they were sent, even if you later take it out or stop sharing. When you take something out, their neoloopy removes it from their copy the next time it fetches, but that is a courtesy, not a guarantee.</li>
-<li>Someone who joins the team after a send gets nothing until you send again. Sharing names them, and the next confirmation shows who is sent it for the first time.</li>
-<li>A file you add to an exposed folder waits for your next send. Sharing lists it as not sent yet.</li>
-<li>There are no settings per person and no separate setting for a person's agents any more. Anything you had set to "Person only, not their agents" now counts as sent to that person, and their agents can read it after their next fetch.</li>
-<li>The first time you open Sharing after updating, it shows what each person was already sent under your earlier rules. Something only some people could see is not exposed to the whole team: Sharing says who still has it, and it stops being sent when you next send.</li>
-<li>"Who was sent what" keeps a record of every send.</li>
 </ul>
 <h2>PDF headings</h2>
 <ul>
