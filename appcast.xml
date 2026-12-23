@@ -5,33 +5,44 @@
     <description>Most recent neoloopy updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.16.1</title>
-      <sparkle:version>75</sparkle:version>
-      <sparkle:shortVersionString>3.16.1</sparkle:shortVersionString>
-      <pubDate>Wed, 23 Dec 2026 13:18:06 -0000</pubDate>
-      <description><![CDATA[<h1>neoloopy 3.16.1 (build 75)</h1>
-<p>neoloopy starts faster, opens models faster, and asks before Sync deletes most of a vault.</p>
+      <title>Version 3.16.2</title>
+      <sparkle:version>76</sparkle:version>
+      <sparkle:shortVersionString>3.16.2</sparkle:shortVersionString>
+      <pubDate>Wed, 23 Dec 2026 19:48:42 -0000</pubDate>
+      <description><![CDATA[<h1>neoloopy 3.16.2 (build 76)</h1>
+<p>Personal Cloud sync now works in the Mac app, renaming a variable no longer breaks the equations that use it, and Linux gets its first update since 3.5.0.</p>
 <h2>Scope</h2>
 <ul>
-<li><strong>macOS, iOS and Android.</strong> The macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, and the Android app as a direct <code>.apk</code>. Windows and Linux builds stay at 3.5.0.</li>
+<li><strong>macOS, Android and Linux.</strong> The macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the Android app as a direct <code>.apk</code>, and the Linux x64 app as an AppImage and a tarball. iPhone and iPad stay at 3.16.1. Windows stays at 3.5.0.</li>
 </ul>
-<h2>Faster start, faster models</h2>
+<h2>Renaming a variable</h2>
 <ul>
-<li><strong>The Models list appears sooner after launch.</strong> On an iPhone 12 Pro with a test vault of 45 models, it took about half a second instead of a second and a half.</li>
-<li><strong>A model's loops and notes are ready sooner.</strong> On the same iPhone and vault, about 3 seconds after the tap instead of 11.5.</li>
-<li>The first launch of this version still reads every note once. After that, neoloopy rereads only the notes that changed, also after an app update.</li>
+<li><strong>Renaming a variable now updates every equation, scenario and check that uses it,</strong> also in models that include this one as a subsystem. Before, the equations kept the old name and the model stopped simulating.</li>
+<li>A new name that would leave an equation unclear, or stop the model from simulating, is refused with a message, and nothing is changed.</li>
+<li>Agent-based specs still need the new name entered by hand. A model that an earlier rename broke is not repaired: enter the new name in its equations.</li>
 </ul>
-<h2>Sync and team vaults</h2>
+<h2>Personal Cloud sync on the Mac</h2>
 <ul>
-<li><strong>Sync asks before it deletes most of a vault.</strong> If all or most synced files are gone from a vault folder, for example because its disk is not connected, that device now stops syncing and asks whether to restore them or delete them everywhere.</li>
-<li>If another device deleted all or most of the files, this device asks before it deletes them here. You can keep them and upload them again.</li>
-<li>Changing only upper and lower case in a file or folder name no longer deletes the file on other Macs.</li>
-<li>An interrupted sync no longer makes conflict copies of identical files.</li>
-<li>Fixed: Sync could miss a change saved on another device while this one was uploading other files.</li>
-<li>Deletions from another device now appear about 12 seconds later.</li>
-<li><strong>Please update neoloopy on every device.</strong> Devices with an earlier version do not have these protections.</li>
+<li><strong>Setting up personal Cloud sync now unlocks this Mac, and it stays unlocked after a restart.</strong> Earlier versions of the Mac app could not store the sync key.</li>
+<li><strong>If an earlier setup left your Mac locked,</strong> enter the recovery code you were shown, or reset sync.</li>
+<li>The Mac keeps the sync key and the recovery code in your login keychain. The recovery code does not travel to your other devices through iCloud Keychain, so keep a copy of it.</li>
+<li>If the login keychain does not take the key, neoloopy now says so.</li>
+<li>Team vaults do not use this key and work as before.</li>
+</ul>
+<h2>Linux</h2>
+<ul>
+<li><strong>On Linux you get</strong> causal-loop diagrams, equations and simulation, Graph Models, Futures, dashboards, scenario comparison, Insights, the guided build, import and export, and the command line tool with its MCP server. Agent-based results can be viewed, not made.</li>
+<li><strong>Linux no longer has</strong> sign-in, paid plans, cloud sync, team vaults and publishing, which 3.5.0 had. If you use them on Linux, stay on 3.5.0. Updating deletes no vault: a team vault that was open stays on disk, and the app opens your personal vault.</li>
+<li>Process models, Game Theory and the folder vault are not part of the Linux app.</li>
+<li>Saving an export to a file works. An existing file is never replaced: choose another name.</li>
+<li>The update button in the Linux app works again.</li>
+<li>"Install neoloopy CLI" is in the tarball version only.</li>
+</ul>
+<h2>Other changes</h2>
+<ul>
+<li>An export that cannot be saved now says so.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.16.1/neoloopy-macos.zip" sparkle:edSignature="q4WjPK9RPfVFYYg5mUYKQQ/n4kGIkgBzO4EBgwUfizVUwq1WHEc1njQJwcTKbXJdwIJrpCDAYd+BvVt87H0NCw==" sparkle:os="macos" length="107662087" type="application/octet-stream"/>
+      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.16.2/neoloopy-macos.zip" sparkle:edSignature="kl/qn/WFdaylTJc4UgBrdPcwcZtSirBJent+TRdr3txWphzv7TsPTZ54GIYqqAeiY5g7vC/lX2rf0IJMzDorCQ==" sparkle:os="macos" length="107840801" type="application/octet-stream"/>
     </item>
     <item>
       <title>Version 3.5.0</title>
