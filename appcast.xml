@@ -5,44 +5,46 @@
     <description>Most recent neoloopy updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.16.2</title>
-      <sparkle:version>76</sparkle:version>
-      <sparkle:shortVersionString>3.16.2</sparkle:shortVersionString>
-      <pubDate>Wed, 23 Dec 2026 19:48:42 -0000</pubDate>
-      <description><![CDATA[<h1>neoloopy 3.16.2 (build 76)</h1>
-<p>Personal Cloud sync now works in the Mac app, renaming a variable no longer breaks the equations that use it, and Linux gets its first update since 3.5.0.</p>
+      <title>Version 3.17.0</title>
+      <sparkle:version>77</sparkle:version>
+      <sparkle:shortVersionString>3.17.0</sparkle:shortVersionString>
+      <pubDate>Thu, 24 Dec 2026 04:39:02 -0000</pubDate>
+      <description><![CDATA[<h1>neoloopy 3.17.0 (build 77)</h1>
+<p>Your models on your Mac, iPhone, iPad and Android devices, free, through your own Google Drive.</p>
 <h2>Scope</h2>
 <ul>
-<li><strong>macOS, Android and Linux.</strong> The macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the Android app as a direct <code>.apk</code>, and the Linux x64 app as an AppImage and a tarball. iPhone and iPad stay at 3.16.1. Windows stays at 3.5.0.</li>
+<li><strong>macOS, iOS, Android and Linux.</strong> The macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, the Android app as a direct <code>.apk</code>, and the Linux x64 app as an AppImage and a tarball. Windows stays at 3.5.0.</li>
+<li><strong>Google Drive sync is on Mac, iPhone, iPad and Android</strong>, not on Linux or Windows. On Linux this version adds nothing new.</li>
 </ul>
-<h2>Renaming a variable</h2>
+<h2>Sync through your own Google Drive</h2>
+<ul>
+<li><strong>Choose Google Drive in Sync settings, sign in to Google, and save your recovery code.</strong> On the next device, sign in and enter the code. No neoloopy account is needed.</li>
+<li><strong>Everything is encrypted before it leaves your device,</strong> the names of your files and folders too. neoloopy may use only a hidden folder of its own in your Drive. It cannot see your other files.</li>
+<li><strong>The recovery code is the only way to open the copy on another device.</strong> We do not have it.</li>
+<li>Sync runs while the app is open, not after you close it.</li>
+<li>With Google Drive sync, if two devices change the same file at the same moment, both versions are kept.</li>
+<li>Each device syncs your own models in one way: Google Drive, neoloopy Cloud or not at all. The choice is for that device only.</li>
+<li>"Disconnect" stops sync on one device. Your files, the cloud copy and the recovery code on that device stay. "Delete cloud copy" removes everything neoloopy stored in your Drive.</li>
+<li>Neither takes back the permission you gave at Google. You can do that in your Google Account, and it stops sync on all your devices.</li>
+</ul>
+<h2>Games and sync</h2>
+<ul>
+<li><strong>A vault that holds Game Theory games does not sync,</strong> neither through Google Drive nor through Cloud sync: games stay on the device they were made on.</li>
+<li>A vault that syncs cannot take games later, even after sync is turned off. Keep games in a vault of their own.</li>
+</ul>
+<h2>iPhone and iPad</h2>
+<p>These came to the other platforms with 3.16.2, which was not released for iPhone and iPad:</p>
 <ul>
 <li><strong>Renaming a variable now updates every equation, scenario and check that uses it,</strong> also in models that include this one as a subsystem. Before, the equations kept the old name and the model stopped simulating.</li>
 <li>A new name that would leave an equation unclear, or stop the model from simulating, is refused with a message, and nothing is changed.</li>
 <li>Agent-based specs still need the new name entered by hand. A model that an earlier rename broke is not repaired: enter the new name in its equations.</li>
-</ul>
-<h2>Personal Cloud sync on the Mac</h2>
-<ul>
-<li><strong>Setting up personal Cloud sync now unlocks this Mac, and it stays unlocked after a restart.</strong> Earlier versions of the Mac app could not store the sync key.</li>
-<li><strong>If an earlier setup left your Mac locked,</strong> enter the recovery code you were shown, or reset sync.</li>
-<li>The Mac keeps the sync key and the recovery code in your login keychain. The recovery code does not travel to your other devices through iCloud Keychain, so keep a copy of it.</li>
-<li>If the login keychain does not take the key, neoloopy now says so.</li>
-<li>Team vaults do not use this key and work as before.</li>
-</ul>
-<h2>Linux</h2>
-<ul>
-<li><strong>On Linux you get</strong> causal-loop diagrams, equations and simulation, Graph Models, Futures, dashboards, scenario comparison, Insights, the guided build, import and export, and the command line tool with its MCP server. Agent-based results can be viewed, not made.</li>
-<li><strong>Linux no longer has</strong> sign-in, paid plans, cloud sync, team vaults and publishing, which 3.5.0 had. If you use them on Linux, stay on 3.5.0. Updating deletes no vault: a team vault that was open stays on disk, and the app opens your personal vault.</li>
-<li>Process models, Game Theory and the folder vault are not part of the Linux app.</li>
-<li>Saving an export to a file works. An existing file is never replaced: choose another name.</li>
-<li>The update button in the Linux app works again.</li>
-<li>"Install neoloopy CLI" is in the tarball version only.</li>
+<li>An export that cannot be saved now says so.</li>
 </ul>
 <h2>Other changes</h2>
 <ul>
-<li>An export that cannot be saved now says so.</li>
+<li>Cloud sync and team vaults work as before.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.16.2/neoloopy-macos.zip" sparkle:edSignature="kl/qn/WFdaylTJc4UgBrdPcwcZtSirBJent+TRdr3txWphzv7TsPTZ54GIYqqAeiY5g7vC/lX2rf0IJMzDorCQ==" sparkle:os="macos" length="107840801" type="application/octet-stream"/>
+      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.17.0/neoloopy-macos.zip" sparkle:edSignature="FhR4gAnIl2lMczk57m93n/GWImFCwfJSUtRwFlX6JSmIoQgsEICZjDnEb6Tm6oXlKU21iEleBLa5iW+MIG9qCA==" sparkle:os="macos" length="108107032" type="application/octet-stream"/>
     </item>
     <item>
       <title>Version 3.5.0</title>
