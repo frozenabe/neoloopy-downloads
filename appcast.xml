@@ -5,36 +5,46 @@
     <description>Most recent neoloopy updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.18.1</title>
-      <sparkle:version>79</sparkle:version>
-      <sparkle:shortVersionString>3.18.1</sparkle:shortVersionString>
-      <pubDate>Sun, 27 Dec 2026 02:43:22 -0000</pubDate>
-      <description><![CDATA[<h1>neoloopy 3.18.1 (build 79)</h1>
-<p>A correction for team vaults: switching between your own vault and a team vault could sync the wrong folder.</p>
+      <title>Version 3.19.0</title>
+      <sparkle:version>80</sparkle:version>
+      <sparkle:shortVersionString>3.19.0</sparkle:shortVersionString>
+      <pubDate>Sun, 27 Dec 2026 11:35:23 -0000</pubDate>
+      <description><![CDATA[<h1>neoloopy 3.19.0 (build 80)</h1>
+<p>On Linux: folder vaults, the document pipeline, and a command line tool that signs you in. Everywhere: a link in a note opens only a web or email address.</p>
 <h2>Scope</h2>
 <ul>
-<li><strong>macOS, iOS, Android and Linux.</strong> The same files as 3.18.0: the macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, the Android app as a direct <code>.apk</code>, and the Linux x64 app as an AppImage and a tarball. Windows stays at 3.5.0.</li>
-<li><strong>Only people who use a team vault are affected.</strong> If you never opened a team vault, nothing changes for you. The Linux app has no sync and no team vaults: only its version number changes.</li>
+<li><strong>macOS, iOS, Android and Linux.</strong> The same files as 3.18.1: the macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, the Android app as a direct <code>.apk</code>, and the Linux x64 app as an AppImage and a tarball. Windows stays at 3.5.0.</li>
+<li><strong>On macOS, iOS and Android only the links in notes change.</strong> Everything under "Linux" is in the Linux files alone.</li>
 </ul>
-<h2>Switching between your own vault and a team vault</h2>
+<h2>Links in notes</h2>
 <ul>
-<li><strong>Fixed: a sync that started while you switched vaults could pair one vault's folder with the other vault's cloud copy.</strong> Your own models could then be uploaded to the team vault, where every member sees them, and the team's models could appear in your own vault and in your own cloud copy. Sync showed "synced" and said nothing.</li>
-<li>Models in your own vault are encrypted before they leave your device. Models in a team vault are not encrypted in that way, so a model of your own that reached a team vault was stored like the team's.</li>
-<li>One switch rarely hit the moment. But when a switch failed, for example because the team's folder could not be opened, the wrong pair stayed until neoloopy was restarted, and each sync repeated it.</li>
-<li>Every earlier version with team vaults has this fault, with neoloopy Cloud, Google Drive and iCloud.</li>
-<li>Now a vault's folder is always synced with its own copy, also when a switch fails or a sync starts in the middle of one.</li>
+<li><strong>A link in a note opens only a complete web address (<code>https://</code> or <code>http://</code>) or email address (<code>mailto:</code>).</strong> Before, neoloopy handed every address to the system, which opens whatever it is given. For a <code>file:</code> address that can mean that a program runs, for a network address that a server is contacted, and for an app's own address that the app starts.</li>
+<li>Notes reach you from other people: in a team vault, a copied folder, an imported model. The text of a link does not have to say where it leads.</li>
+<li>An address that is not opened is shown as plain text, with Copy and Close. There is no way to open it anyway: you keep the address and can judge it.</li>
+<li>Characters you cannot see in an address are written out as codes, such as <code>[U+202E]</code>. Copy still gives the exact address.</li>
 </ul>
-<h2>What the update does not do</h2>
+<h2>Linux</h2>
 <ul>
-<li><strong>It does not sort models that were already mixed.</strong> If you use a team vault, look through it for models that belong to your own vault, and through your own vault for the team's. Delete them where they do not belong. A model deleted in a team vault is deleted for the whole team.</li>
-<li>A switch that fails still says nothing: the vault you had open stays open. Try again.</li>
-<li><strong>Please update neoloopy on every device.</strong> A device with an earlier version can still mix the two.</li>
+<li><strong>Folder vaults.</strong> Name a folder of documents as a vault, build it and search it: each result names the file and the place in it. In the app, from the vault menu of the Models list, and in the command line tool (<code>folder-designate</code>, <code>folder-build</code>, <code>folder-status</code>, <code>folder-search</code>).</li>
+<li>"Open original" on a cited source opens a file only from a folder that was designated on this computer. A vault received from somebody else cannot name a folder of yours.</li>
+<li><strong>The document pipeline</strong>, which reads those documents. Four of its commands (<code>ingest-init</code>, <code>ingest-run</code>, <code>ingest-reparse</code>, <code>ingest-compact</code>) need a Commercial plan.</li>
+<li><strong>Sign-in in the command line tool.</strong> <code>neoloopy sign-in</code> in a terminal asks for your email and for the code mailed to it. The tool keeps you signed in and renews the session by itself, as the Mac app does. <code>neoloopy whoami</code> names the account and <code>neoloopy sign-out</code> ends the session. The tool makes no account: that is done at &lt;https://neoloopy.com/account&gt;.</li>
+<li>Behind a company proxy the tool reads <code>https_proxy</code>, <code>HTTPS_PROXY</code>, <code>no_proxy</code> and <code>NO_PROXY</code>, and it trusts the certificates of the system store. <code>docs/linux-sign-in.md</code> has the details.</li>
+<li>The app window in the tarball takes GTK 3, libsecret and a drawing library from the system. A desktop Ubuntu has them; Ubuntu under WSL may not. On Ubuntu 22.04 this installs them: <code>sudo apt update &amp;&amp; sudo apt install libgtk-3-0 libsecret-1-0 libegl1 libgl1</code>. The command line tool needs none of them.</li>
+<li><strong>Fixed: the command line tool packed inside the AppImage did not run.</strong> In every earlier Linux AppImage it ended without running a command. The tool in the tarball worked.</li>
+</ul>
+<h2>What Linux does not have</h2>
+<ul>
+<li>Process models and Game Theory; accounts in the app window (sign-in, paid plans, cloud sync, publishing); team vaults.</li>
+<li>Scanned documents are not read: <code>folder-status</code> marks them <code>quarantined</code>.</li>
+<li>Under WSL, keep a folder vault on the Linux disk, for example under <code>/home</code>, not on a Windows drive (<code>/mnt/c</code>).</li>
+<li>The kept session is the file <code>~/.config/neoloopy/session.json</code>. Programs you run can read it, under WSL also Windows programs of the same Windows user. Do not copy it to another computer: a second user of the same session ends it for both.</li>
 </ul>
 <h2>Other changes</h2>
 <ul>
-<li>None. Sync through iCloud, Google Drive and neoloopy Cloud works as in 3.18.0.</li>
+<li>None. Sync through iCloud, Google Drive and neoloopy Cloud works as in 3.18.1.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.18.1/neoloopy-macos.zip" sparkle:edSignature="2xgYy/wnOwd+F8dQxQ1BpSvX8liK20qitLpShHv+vv+VEuLbmTWartl78jscVIJLwInNN8zuHeq7W0CwFgLXAg==" sparkle:os="macos" length="108278433" type="application/octet-stream"/>
+      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.19.0/neoloopy-macos.zip" sparkle:edSignature="VXrl459IWWeI8kptL6go1tEKaA5NoovX+9IPLR4HA94qLSNSSH74mPNWSN1ABX+Zjqe5RxI0KJR1nv9zYTejBA==" sparkle:os="macos" length="108411476" type="application/octet-stream"/>
     </item>
     <item>
       <title>Version 3.5.0</title>
