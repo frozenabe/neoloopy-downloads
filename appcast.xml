@@ -5,46 +5,45 @@
     <description>Most recent neoloopy updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.17.0</title>
-      <sparkle:version>77</sparkle:version>
-      <sparkle:shortVersionString>3.17.0</sparkle:shortVersionString>
-      <pubDate>Thu, 24 Dec 2026 04:39:02 -0000</pubDate>
-      <description><![CDATA[<h1>neoloopy 3.17.0 (build 77)</h1>
-<p>Your models on your Mac, iPhone, iPad and Android devices, free, through your own Google Drive.</p>
+      <title>Version 3.18.0</title>
+      <sparkle:version>78</sparkle:version>
+      <sparkle:shortVersionString>3.18.0</sparkle:shortVersionString>
+      <pubDate>Sun, 27 Dec 2026 02:07:50 -0000</pubDate>
+      <description><![CDATA[<h1>neoloopy 3.18.0 (build 78)</h1>
+<p>Your models on your Mac, iPhone and iPad, free, now through your own iCloud too.</p>
 <h2>Scope</h2>
 <ul>
 <li><strong>macOS, iOS, Android and Linux.</strong> The macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, the Android app as a direct <code>.apk</code>, and the Linux x64 app as an AppImage and a tarball. Windows stays at 3.5.0.</li>
-<li><strong>Google Drive sync is on Mac, iPhone, iPad and Android</strong>, not on Linux or Windows. On Linux this version adds nothing new.</li>
+<li><strong>iCloud sync is on Mac, iPhone and iPad</strong>, not on Android, Linux or Windows.</li>
+<li><strong>On Android,</strong> the two corrections to Google Drive sync below are new, and the app now knows when another of your devices has moved from Google Drive to iCloud.</li>
+<li><strong>On Linux</strong> this version adds nothing new.</li>
 </ul>
-<h2>Sync through your own Google Drive</h2>
+<h2>Sync through your own iCloud (Mac, iPhone and iPad)</h2>
 <ul>
-<li><strong>Choose Google Drive in Sync settings, sign in to Google, and save your recovery code.</strong> On the next device, sign in and enter the code. No neoloopy account is needed.</li>
-<li><strong>Everything is encrypted before it leaves your device,</strong> the names of your files and folders too. neoloopy may use only a hidden folder of its own in your Drive. It cannot see your other files.</li>
+<li><strong>Choose iCloud in Sync settings and save your recovery code.</strong> On the next device with the same Apple Account, choose iCloud and enter the code. No neoloopy account is needed.</li>
+<li><strong>Everything is encrypted before it leaves your device,</strong> the names of your files and folders too. neoloopy uses a part of your iCloud that only neoloopy can open. It cannot see anything else there.</li>
 <li><strong>The recovery code is the only way to open the copy on another device.</strong> We do not have it.</li>
-<li>Sync runs while the app is open, not after you close it.</li>
-<li>With Google Drive sync, if two devices change the same file at the same moment, both versions are kept.</li>
-<li>Each device syncs your own models in one way: Google Drive, neoloopy Cloud or not at all. The choice is for that device only.</li>
-<li>"Disconnect" stops sync on one device. Your files, the cloud copy and the recovery code on that device stay. "Delete cloud copy" removes everything neoloopy stored in your Drive.</li>
-<li>Neither takes back the permission you gave at Google. You can do that in your Google Account, and it stops sync on all your devices.</li>
+<li>If two devices change the same file at the same moment, both versions are kept.</li>
+<li>The copy counts toward your iCloud storage. When that is full, changes made on this device wait until there is room.</li>
+<li>Sync runs while the app is open, not after you close it. A vault that holds Game Theory games does not sync.</li>
+<li>"Delete cloud copy" removes everything neoloopy stored in your iCloud. Your files stay.</li>
 </ul>
-<h2>Games and sync</h2>
+<h2>Moving from Google Drive to iCloud</h2>
 <ul>
-<li><strong>A vault that holds Game Theory games does not sync,</strong> neither through Google Drive nor through Cloud sync: games stay on the device they were made on.</li>
-<li>A vault that syncs cannot take games later, even after sync is turned off. Keep games in a vault of their own.</li>
+<li>Google Drive sync works as before, and nothing moves by itself. Each device syncs your own models in one way: iCloud, Google Drive, neoloopy Cloud or not at all.</li>
+<li><strong>Update neoloopy on all your devices before you move.</strong> When one device moves, the others that use Google Drive pause and ask what to do. Version 3.17.0 cannot ask: it stops and asks for the update.</li>
+<li>An Android device cannot use iCloud. It pauses too, says so, and can go on with Google Drive.</li>
 </ul>
-<h2>iPhone and iPad</h2>
-<p>These came to the other platforms with 3.16.2, which was not released for iPhone and iPad:</p>
+<h2>Corrections to Google Drive sync (Mac, iPhone, iPad and Android)</h2>
 <ul>
-<li><strong>Renaming a variable now updates every equation, scenario and check that uses it,</strong> also in models that include this one as a subsystem. Before, the equations kept the old name and the model stopped simulating.</li>
-<li>A new name that would leave an equation unclear, or stop the model from simulating, is refused with a message, and nothing is changed.</li>
-<li>Agent-based specs still need the new name entered by hand. A model that an earlier rename broke is not repaired: enter the new name in its equations.</li>
-<li>An export that cannot be saved now says so.</li>
+<li><strong>If the connection failed just as you set up Google Drive sync, trying again now works.</strong> Before, neoloopy could ask for a recovery code that nobody had been shown.</li>
+<li><strong>A second device now names the right number of models.</strong> If the first device was still uploading, the question before connecting named too few. All of them were synced; only the number was wrong.</li>
 </ul>
 <h2>Other changes</h2>
 <ul>
 <li>Cloud sync and team vaults work as before.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.17.0/neoloopy-macos.zip" sparkle:edSignature="FhR4gAnIl2lMczk57m93n/GWImFCwfJSUtRwFlX6JSmIoQgsEICZjDnEb6Tm6oXlKU21iEleBLa5iW+MIG9qCA==" sparkle:os="macos" length="108107032" type="application/octet-stream"/>
+      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.18.0/neoloopy-macos.zip" sparkle:edSignature="kC/59H1kqm1+bHOeFXV55Zr/TLwIrH6l/dmVWD4kGclJnyg0Dcx0Lf4VfC2OoGZuufI82TZoYse2YlvmJtqnAg==" sparkle:os="macos" length="108268105" type="application/octet-stream"/>
     </item>
     <item>
       <title>Version 3.5.0</title>
