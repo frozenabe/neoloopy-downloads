@@ -5,30 +5,42 @@
     <description>Most recent neoloopy updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.19.2</title>
-      <sparkle:version>82</sparkle:version>
-      <sparkle:shortVersionString>3.19.2</sparkle:shortVersionString>
-      <pubDate>Mon, 28 Dec 2026 09:18:15 -0000</pubDate>
-      <description><![CDATA[<h1>neoloopy 3.19.2 (build 82)</h1>
-<p>Three corrections for sync. They protect a file when two devices save it at the same moment, when a device cannot open it, and when its download is cut off.</p>
+      <title>Version 3.20.0</title>
+      <sparkle:version>83</sparkle:version>
+      <sparkle:shortVersionString>3.20.0</sparkle:shortVersionString>
+      <pubDate>Mon, 28 Dec 2026 19:51:22 -0000</pubDate>
+      <description><![CDATA[<h1>neoloopy 3.20.0 (build 83)</h1>
+<p>Four corrections: confirming in a folder vault, copies of folders that others share with you, sync of a file that did not really change, and the installed <code>neoloopy</code> command.</p>
 <h2>Scope</h2>
 <ul>
-<li><strong>macOS, iOS, Android and Linux.</strong> The same files as 3.19.1: the macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, the Android app as a direct <code>.apk</code>, and the Linux x64 app as an AppImage and a tarball. Windows stays at 3.5.0.</li>
-<li>The Linux app has no accounts and no sync in its window. For Linux this version changes nothing but the number.</li>
+<li><strong>macOS, iOS, Android and Linux.</strong> The same files as 3.19.2: the macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, the Android app as a direct <code>.apk</code>, and the Linux x64 app as an AppImage and a tarball. Windows stays at 3.5.0.</li>
+<li>iPhone, iPad and Android have no folder vaults and no installed command: for them this version brings the correction of sync.</li>
+<li>The Linux app has no accounts and no sync in its window: for Linux it brings the corrections of folder vaults and of the installed command.</li>
+</ul>
+<h2>Folder vaults (Mac and Linux)</h2>
+<ul>
+<li><strong>Confirm settles only what you were shown.</strong> Before, a suggestion or a rebuild that arrived while you were reading was confirmed with it, unread. Now neoloopy confirms nothing in that case, shows the item as it is now and asks again.</li>
+<li><strong>A folder that was shared with you no longer keeps files that belong to nobody when a download of it was stopped.</strong> The next download finds and replaces them, and they go when the share ends. A file that you made yourself in the copy stays yours.</li>
 </ul>
 <h2>Sync</h2>
 <ul>
-<li><strong>When two of your devices save the same file at almost the same moment, neither save is silently replaced any more.</strong> This holds for neoloopy Cloud and for team vaults. Before, the later save could replace the earlier one without a word. Now the device that comes second fetches the other version and keeps its own beside it as a conflict copy. Until that is done, it says "files are not synced yet"; sync goes on by itself.</li>
-<li><strong>A file in neoloopy Cloud that a device cannot open no longer stops sync for the whole vault.</strong> All other files sync. The sync settings list the files that cannot be opened and say how to make them readable again.</li>
-<li><strong>A download that is cut off, by a full disk or because the app stops, no longer damages the file.</strong> The file on your device stays as it was, and no cut-off version is sent to your other devices. This holds for neoloopy Cloud, team vaults, Google Drive and iCloud.</li>
+<li><strong>A file whose contents did not change on the server no longer counts as a change.</strong> Before, this could turn an edit of yours into a conflict copy, for example when a team's model was revealed.</li>
+</ul>
+<h2>The installed <code>neoloopy</code> command</h2>
+<ul>
+<li><strong>A vault folder is taken by its exact name.</strong> Before, a name with characters such as <code>$</code> or a backquote could lead the command to another folder, and a part of the name could be run as a command.</li>
+<li>The update does not change a command that is already installed. If your vault folder's name holds such a character, install the command again from the app.</li>
+</ul>
+<h2>For scripts, agents and other apps</h2>
+<ul>
+<li><strong><code>folder-confirm</code> now needs <code>--seen</code></strong> (over MCP: <code>seen</code>), the value of what the owner was shown, from <code>folder-node</code> or <code>folder-status</code>. Without it the call is refused with a sentence that says where the value comes from. When something changed since, the answer is <code>stale_token</code> and nothing is settled.</li>
+<li><strong>Bainso needs version 0.1.3 or later</strong> to confirm sources with this version.</li>
 </ul>
 <h2>Good to know</h2>
 <ul>
-<li><strong>Please update neoloopy on every device.</strong> A device with an earlier version still saves over a newer file, and can still send a cut-off file to the others.</li>
-<li>The update does not repair a file that was replaced or cut off before.</li>
-<li>When sync replaces a file on your device, the new file does not keep a Finder tag or comment of the old one. A file that you had set to read-only is replaced too.</li>
+<li>A copy of a shared folder that an earlier version left with such files is not repaired by the update. Remove the copy's folder, whose path neoloopy shows under the share, and open the share again.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.19.2/neoloopy-macos.zip" sparkle:edSignature="ibOovUvI/bpblCdGi0bB7mKtOaPndnK1kmMG3NgAbU41ssV8gNWx/BGaOmpyVCh7MJlvoaaMPAUU7I79Yib1DA==" sparkle:os="macos" length="108496493" type="application/octet-stream"/>
+      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.20.0/neoloopy-macos.zip" sparkle:edSignature="mU3GiDigtegIZzZKK3GFfF5kkbyIiJe6pBXcv/CFx05AjEGGbyYkpkn+aIjZB1EkoEmm2uTTQsSpLrZEDto/Dg==" sparkle:os="macos" length="108509938" type="application/octet-stream"/>
     </item>
     <item>
       <title>Version 3.5.0</title>
