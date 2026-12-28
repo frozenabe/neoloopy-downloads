@@ -5,48 +5,30 @@
     <description>Most recent neoloopy updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.19.1</title>
-      <sparkle:version>81</sparkle:version>
-      <sparkle:shortVersionString>3.19.1</sparkle:shortVersionString>
-      <pubDate>Mon, 28 Dec 2026 01:31:15 -0000</pubDate>
-      <description><![CDATA[<h1>neoloopy 3.19.1 (build 81)</h1>
-<p>Corrections for your account, for sync, and for a vault that cannot be opened. One of them is about "Delete account": please read that part if you deleted an account.</p>
+      <title>Version 3.19.2</title>
+      <sparkle:version>82</sparkle:version>
+      <sparkle:shortVersionString>3.19.2</sparkle:shortVersionString>
+      <pubDate>Mon, 28 Dec 2026 09:18:15 -0000</pubDate>
+      <description><![CDATA[<h1>neoloopy 3.19.2 (build 82)</h1>
+<p>Three corrections for sync. They protect a file when two devices save it at the same moment, when a device cannot open it, and when its download is cut off.</p>
 <h2>Scope</h2>
 <ul>
-<li><strong>macOS, iOS, Android and Linux.</strong> The same files as 3.19.0: the macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, the Android app as a direct <code>.apk</code>, and the Linux x64 app as an AppImage and a tarball. Windows stays at 3.5.0.</li>
-<li>The Linux app has no accounts, no sync and no team vaults in its window: of the changes below only "Opening a vault" applies to it.</li>
-<li><strong>iPhone and iPad come from 3.18.1.</strong> They also get the change of 3.19.0: a link in a note opens only a complete web or email address.</li>
-</ul>
-<h2>Your account</h2>
-<ul>
-<li><strong>Fixed: "Delete account" could say "Your account was deleted." when nothing was deleted.</strong> This happened when your session on that device ended while the question was open, for example because you had signed out everywhere from another device. The account, its cloud data and a paid plan stayed, and the plan went on being charged.</li>
-<li><strong>Fixed: if somebody else signed in on the same device while the question was open, their account was deleted instead.</strong> Now only the account you were asked about can be deleted. If that is not possible, nothing is deleted and neoloopy says so.</li>
-<li><strong>If you deleted an account and want to be sure: sign in with it and look.</strong> If your plan, your teams or your synced files are still there, the account was not deleted. Delete it again with this version. If nothing is there, the old account is gone, and signing in has made a new, empty one.</li>
-<li><strong>"Sign out everywhere" now asks the server first.</strong> Without a connection it signed out only this device and said nothing, so a lost phone stayed signed in. Now it tells you that it did not work, and you can try again.</li>
-<li>After you sign out, or when another person signs in on the same device, the plan, the teams and the licence files of the person before no longer come back.</li>
-<li>When an account is deleted, its sync key is removed from the device too.</li>
-</ul>
-<h2>Opening a vault</h2>
-<ul>
-<li><strong>If your vault cannot be opened, neoloopy no longer stays on its launch screen.</strong> It names the folder or the team, and you can try again, choose another folder, or open your personal vault instead of a team's.</li>
-<li>When a switch to another vault fails, neoloopy says so, and the vault you had open stays open, also after a restart.</li>
+<li><strong>macOS, iOS, Android and Linux.</strong> The same files as 3.19.1: the macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, the Android app as a direct <code>.apk</code>, and the Linux x64 app as an AppImage and a tarball. Windows stays at 3.5.0.</li>
+<li>The Linux app has no accounts and no sync in its window. For Linux this version changes nothing but the number.</li>
 </ul>
 <h2>Sync</h2>
 <ul>
-<li><strong>A new recovery code is no longer lost when the connection drops or neoloopy is closed at the wrong moment.</strong> This holds for neoloopy Cloud, Google Drive and iCloud.</li>
-<li>When two of your devices make a new recovery code at the same moment, only one is told that its code counts. For Google Drive this needs the update on both devices.</li>
-<li>"Restore" on Google Drive also works after neoloopy was closed and opened again.</li>
-<li>Sync that you turned off stays off.</li>
-<li>An answer to "Restore files" or "Keep files" is kept when the sync after it fails, and the next sync finishes it.</li>
-<li>When you move a vault from neoloopy Cloud to Google Drive or iCloud, a neoloopy Cloud sync that is still running stops at the next file.</li>
-<li>A file in iCloud that could not be found once is asked for again.</li>
+<li><strong>When two of your devices save the same file at almost the same moment, neither save is silently replaced any more.</strong> This holds for neoloopy Cloud and for team vaults. Before, the later save could replace the earlier one without a word. Now the device that comes second fetches the other version and keeps its own beside it as a conflict copy. Until that is done, it says "files are not synced yet"; sync goes on by itself.</li>
+<li><strong>A file in neoloopy Cloud that a device cannot open no longer stops sync for the whole vault.</strong> All other files sync. The sync settings list the files that cannot be opened and say how to make them readable again.</li>
+<li><strong>A download that is cut off, by a full disk or because the app stops, no longer damages the file.</strong> The file on your device stays as it was, and no cut-off version is sent to your other devices. This holds for neoloopy Cloud, team vaults, Google Drive and iCloud.</li>
 </ul>
-<h2>What the update does not do</h2>
+<h2>Good to know</h2>
 <ul>
-<li><strong>It does not repair a neoloopy Cloud copy that your other devices cannot read.</strong> You can tell by a message on those devices, at every sync: "Sync failed: cannot open … from the server with this device's sync key". This can only concern you if you turned on sync before version 3.9.0, never confirmed the recovery code on one device, and later reset sync from another. If you see the message, choose "Reset sync" on the device that has your files, then enter the new recovery code on the others. The files on your devices are not affected.</li>
-<li><strong>Please update neoloopy on every device.</strong> A device with an earlier version still has these faults.</li>
+<li><strong>Please update neoloopy on every device.</strong> A device with an earlier version still saves over a newer file, and can still send a cut-off file to the others.</li>
+<li>The update does not repair a file that was replaced or cut off before.</li>
+<li>When sync replaces a file on your device, the new file does not keep a Finder tag or comment of the old one. A file that you had set to read-only is replaced too.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.19.1/neoloopy-macos.zip" sparkle:edSignature="uIL8UnezswBhLt/s8F49DBDkgmWzggly6pcZmwuC8UjEBVxdaIhtCrzTqlXg7EGhaIZkPwurYKqzg1BzI5IcAQ==" sparkle:os="macos" length="108459435" type="application/octet-stream"/>
+      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.19.2/neoloopy-macos.zip" sparkle:edSignature="ibOovUvI/bpblCdGi0bB7mKtOaPndnK1kmMG3NgAbU41ssV8gNWx/BGaOmpyVCh7MJlvoaaMPAUU7I79Yib1DA==" sparkle:os="macos" length="108496493" type="application/octet-stream"/>
     </item>
     <item>
       <title>Version 3.5.0</title>
