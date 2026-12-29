@@ -5,42 +5,61 @@
     <description>Most recent neoloopy updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.20.0</title>
-      <sparkle:version>83</sparkle:version>
-      <sparkle:shortVersionString>3.20.0</sparkle:shortVersionString>
-      <pubDate>Mon, 28 Dec 2026 19:51:22 -0000</pubDate>
-      <description><![CDATA[<h1>neoloopy 3.20.0 (build 83)</h1>
-<p>Four corrections: confirming in a folder vault, copies of folders that others share with you, sync of a file that did not really change, and the installed <code>neoloopy</code> command.</p>
+      <title>Version 3.21.0</title>
+      <sparkle:version>84</sparkle:version>
+      <sparkle:shortVersionString>3.21.0</sparkle:shortVersionString>
+      <pubDate>Tue, 29 Dec 2026 13:42:35 -0000</pubDate>
+      <description><![CDATA[<h1>neoloopy 3.21.0 (build 84)</h1>
+<p>Undo and redo in every editor, a Graph that shows all of itself, and every way of modeling free for everyone.</p>
 <h2>Scope</h2>
 <ul>
-<li><strong>macOS, iOS, Android and Linux.</strong> The same files as 3.19.2: the macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, the Android app as a direct <code>.apk</code>, and the Linux x64 app as an AppImage and a tarball. Windows stays at 3.5.0.</li>
-<li>iPhone, iPad and Android have no folder vaults and no installed command: for them this version brings the correction of sync.</li>
-<li>The Linux app has no accounts and no sync in its window: for Linux it brings the corrections of folder vaults and of the installed command.</li>
+<li><strong>macOS, iOS, Android and Linux.</strong> The macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, the Android app as a direct <code>.apk</code>, and the Linux x64 app as an AppImage and a tarball. Windows stays at 3.5.0.</li>
+<li><strong>On Linux</strong> there is still no Process and no Games, neither in the window nor in the command. Loop diagrams, stock and flow, Graph, folder vaults, agent-based modeling and the document pipeline have what is said below.</li>
+<li><strong>On Android</strong> there are still no Games. Everything else below that is not a command is there.</li>
+<li>Building agent-based models and running the document pipeline are commands of the <code>neoloopy</code> tool and MCP, on Mac and Linux. The app shows the results of agent-based models.</li>
 </ul>
-<h2>Folder vaults (Mac and Linux)</h2>
+<h2>Free for everyone</h2>
 <ul>
-<li><strong>Confirm settles only what you were shown.</strong> Before, a suggestion or a rebuild that arrived while you were reading was confirmed with it, unread. Now neoloopy confirms nothing in that case, shows the item as it is now and asks again.</li>
-<li><strong>A folder that was shared with you no longer keeps files that belong to nobody when a download of it was stopped.</strong> The next download finds and replaces them, and they go when the share ends. A file that you made yourself in the copy stays yours.</li>
+<li><strong>Process models, agent-based modeling and the document pipeline need no account and no license any more.</strong> You can create, edit, run and analyse a process in the app, and use every command for them. What you made before stays as it is.</li>
+<li>A Commercial license now covers two things: local AI search, and sharing a folder vault with a team. An organization with 250 or more employees, or US$10 million or more in annual revenue, still needs one to use neoloopy for business after 90 days.</li>
+<li>One sentence of the license terms changed to say this. Team vaults and neoloopy Cloud are as before.</li>
 </ul>
-<h2>Sync</h2>
+<h2>Undo and redo in every editor</h2>
 <ul>
-<li><strong>A file whose contents did not change on the server no longer counts as a change.</strong> Before, this could turn an edit of yours into a conflict copy, for example when a team's model was revealed.</li>
+<li><strong>Loop diagrams, stock and flow, Graph, Process and Games.</strong> On a computer: Cmd+Z and Shift+Cmd+Z (Ctrl on Linux). On a phone or tablet: tap with two fingers to undo, with three to redo. Two buttons at the bottom left do the same and name the keys or the taps.</li>
+<li><strong>Undo never goes over somebody else's change.</strong> When another device, an agent or another app has changed the same thing since, neoloopy says so and changes nothing.</li>
+<li>On iPhone and iPad the system's own three-finger gestures for copy, paste and undo are off inside neoloopy, because three fingers redo. Copy and paste from the menu work as before.</li>
+<li>In Process, the undo buttons have moved from the side panel to the canvas.</li>
 </ul>
-<h2>The installed <code>neoloopy</code> command</h2>
+<h2>Zoom by scrolling</h2>
 <ul>
-<li><strong>A vault folder is taken by its exact name.</strong> Before, a name with characters such as <code>$</code> or a backquote could lead the command to another folder, and a part of the name could be run as a command.</li>
-<li>The update does not change a command that is already installed. If your vault folder's name holds such a character, install the command again from the app.</li>
+<li>The mouse wheel zooms around the pointer. On a trackpad, scrolling moves the canvas, and with Cmd or Ctrl held it zooms.</li>
 </ul>
-<h2>For scripts, agents and other apps</h2>
+<h2>Graph</h2>
 <ul>
-<li><strong><code>folder-confirm</code> now needs <code>--seen</code></strong> (over MCP: <code>seen</code>), the value of what the owner was shown, from <code>folder-node</code> or <code>folder-status</code>. Without it the call is refused with a sentence that says where the value comes from. When something changed since, the answer is <code>stale_token</code> and nothing is settled.</li>
-<li><strong>Bainso needs version 0.1.3 or later</strong> to confirm sources with this version.</li>
+<li><strong>Fit shows every node.</strong> Before, a large graph was cut off at the sides, on a phone above all.</li>
+<li><strong>You can zoom out further,</strong> a little beyond the whole graph.</li>
+<li><strong>Names stay readable while you zoom out.</strong> They keep their size, and where there is no room for all of them the most connected ones stay. Before, all names went at once.</li>
+<li>Circles in a dense graph no longer come to rest over each other. Nodes you pinned stay where you put them.</li>
+<li>Delete or Backspace removes the selected idea or connection. One undo brings it back with its connections.</li>
 </ul>
-<h2>Good to know</h2>
+<h2>Delete in Process and Games</h2>
 <ul>
-<li>A copy of a shared folder that an earlier version left with such files is not repaired by the update. Remove the copy's folder, whose path neoloopy shows under the share, and open the share again.</li>
+<li><strong>Process:</strong> the small menu beside a place, a transition or an arc now has Delete, a right click opens that menu, and Delete or Backspace does the same. One undo brings back everything that went with it.</li>
+<li>The entry in the menu at the top right is now called "Delete process", because it deletes the whole process.</li>
+<li><strong>Games:</strong> Delete or Backspace empties the numbers of the selected outcome.</li>
+</ul>
+<h2>Smaller corrections</h2>
+<ul>
+<li>The folder map moves when you scroll straight up or down on a trackpad or a Magic Mouse.</li>
+</ul>
+<h2>For scripts and agents</h2>
+<ul>
+<li>Without a license, MCP now lists the commands for Process (not on Linux), agent-based modeling and the document pipeline: 36 more on a Mac. <code>LOOPY_PETRI=0</code>, <code>LOOPY_ABM=0</code> and <code>LOOPY_INGEST=0</code> still take a whole group away.</li>
+<li><code>abm-set-uncertainty</code> takes <code>grounding</code>, <code>held-out</code>, <code>loss</code> and <code>alternatives</code> over MCP. Before, it refused them in the form that the tool list asked for.</li>
+<li><code>abm-run</code> has no upper limit for the size of a study: a very large population, horizon or number of repetitions can fill the memory.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.20.0/neoloopy-macos.zip" sparkle:edSignature="mU3GiDigtegIZzZKK3GFfF5kkbyIiJe6pBXcv/CFx05AjEGGbyYkpkn+aIjZB1EkoEmm2uTTQsSpLrZEDto/Dg==" sparkle:os="macos" length="108509938" type="application/octet-stream"/>
+      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.21.0/neoloopy-macos.zip" sparkle:edSignature="XlRpO5xlOOix+7DTNZ2SsgHlQBfxEumq5szPAnxV98QcmP92jvqbSzKuREvY15AHNhAJdgB4sZhWNjkw9pIXDw==" sparkle:os="macos" length="108685729" type="application/octet-stream"/>
     </item>
     <item>
       <title>Version 3.5.0</title>
