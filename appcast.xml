@@ -5,61 +5,55 @@
     <description>Most recent neoloopy updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.21.0</title>
-      <sparkle:version>84</sparkle:version>
-      <sparkle:shortVersionString>3.21.0</sparkle:shortVersionString>
-      <pubDate>Tue, 29 Dec 2026 13:42:35 -0000</pubDate>
-      <description><![CDATA[<h1>neoloopy 3.21.0 (build 84)</h1>
-<p>Undo and redo in every editor, a Graph that shows all of itself, and every way of modeling free for everyone.</p>
+      <title>Version 3.22.0</title>
+      <sparkle:version>85</sparkle:version>
+      <sparkle:shortVersionString>3.22.0</sparkle:shortVersionString>
+      <pubDate>Wed, 30 Dec 2026 12:46:24 -0000</pubDate>
+      <description><![CDATA[<h1>neoloopy 3.22.0 (build 85)</h1>
+<p>See which ideas your models share, try changes before you save them, and always find the way back.</p>
 <h2>Scope</h2>
 <ul>
 <li><strong>macOS, iOS, Android and Linux.</strong> The macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, the Android app as a direct <code>.apk</code>, and the Linux x64 app as an AppImage and a tarball. Windows stays at 3.5.0.</li>
-<li><strong>On Linux</strong> there is still no Process and no Games, neither in the window nor in the command. Loop diagrams, stock and flow, Graph, folder vaults, agent-based modeling and the document pipeline have what is said below.</li>
-<li><strong>On Android</strong> there are still no Games. Everything else below that is not a command is there.</li>
-<li>Building agent-based models and running the document pipeline are commands of the <code>neoloopy</code> tool and MCP, on Mac and Linux. The app shows the results of agent-based models.</li>
+<li>Linux still has no Process and no Games, and Android has no Games.</li>
 </ul>
-<h2>Free for everyone</h2>
+<h2>Vault map</h2>
 <ul>
-<li><strong>Process models, agent-based modeling and the document pipeline need no account and no license any more.</strong> You can create, edit, run and analyse a process in the app, and use every command for them. What you made before stays as it is.</li>
-<li>A Commercial license now covers two things: local AI search, and sharing a folder vault with a team. An organization with 250 or more employees, or US$10 million or more in annual revenue, still needs one to use neoloopy for business after 90 days.</li>
-<li>One sentence of the license terms changed to say this. Team vaults and neoloopy Cloud are as before.</li>
+<li><strong>A map that neoloopy draws from your models.</strong> It shows which ideas the models share. A Graph stays what it was: something you draw yourself.</li>
+<li>It stands above the list of models. Choose a circle to read what it means and where it is used, go on to what is connected, and open a model from there.</li>
+<li>"Same idea as…" says that two variables mean the same, and "New idea" makes one. Undo and redo work here too.</li>
+<li>The map holds the variables that already share an idea. In a model, "Link concept…" in a variable's menu gives it one.</li>
 </ul>
-<h2>Undo and redo in every editor</h2>
+<h2>Preview changes</h2>
 <ul>
-<li><strong>Loop diagrams, stock and flow, Graph, Process and Games.</strong> On a computer: Cmd+Z and Shift+Cmd+Z (Ctrl on Linux). On a phone or tablet: tap with two fingers to undo, with three to redo. Two buttons at the bottom left do the same and name the keys or the taps.</li>
-<li><strong>Undo never goes over somebody else's change.</strong> When another device, an agent or another app has changed the same thing since, neoloopy says so and changes nothing.</li>
-<li>On iPhone and iPad the system's own three-finger gestures for copy, paste and undo are off inside neoloopy, because three fingers redo. Copy and paste from the menu work as before.</li>
-<li>In Process, the undo buttons have moved from the side panel to the canvas.</li>
+<li><strong>Change a model without touching the saved one.</strong> Turn on "Preview changes" in Insights and draw on. "See what changes" says in a few sentences what was added, changed or removed, and which feedback loops appear or go. Then save the changes or drop the draft.</li>
+<li>If the saved model changes meanwhile, on another device or in another app, neoloopy says so and merges nothing by itself.</li>
+<li>Some things are not part of a draft, such as publishing or linking a variable to a shared idea. neoloopy says so when you try.</li>
 </ul>
-<h2>Zoom by scrolling</h2>
+<h2>Find connected</h2>
 <ul>
-<li>The mouse wheel zooms around the pointer. On a trackpad, scrolling moves the canvas, and with Cmd or Ctrl held it zooms.</li>
+<li>In a Graph, choose an idea and press "Find connected". Only what is linked to it stays, up to three steps away. Narrow it by direction, steps, kind or category, and press Exit to have everything back where it was.</li>
 </ul>
-<h2>Graph</h2>
+<h2>The way back</h2>
 <ul>
-<li><strong>Fit shows every node.</strong> Before, a large graph was cut off at the sides, on a phone above all.</li>
-<li><strong>You can zoom out further,</strong> a little beyond the whole graph.</li>
-<li><strong>Names stay readable while you zoom out.</strong> They keep their size, and where there is no room for all of them the most connected ones stay. Before, all names went at once.</li>
-<li>Circles in a dense graph no longer come to rest over each other. Nodes you pinned stay where you put them.</li>
-<li>Delete or Backspace removes the selected idea or connection. One undo brings it back with its connections.</li>
+<li><strong>Back is one step, to where you came from.</strong> Before, the arrow in a model always went to the list of models, also when you had come from a Graph or from another model.</li>
+<li>The place is as you left it: the chosen item, the zoom and the search are still there.</li>
+<li>The arrow says where it leads. From two steps on, the house beside it goes to the list of models at once.</li>
+<li>Cmd+[ goes back on a Mac, Alt+Left on Linux.</li>
+<li>Panels that come up from below have a cross to close them.</li>
 </ul>
-<h2>Delete in Process and Games</h2>
+<h2>Ideas in any script</h2>
 <ul>
-<li><strong>Process:</strong> the small menu beside a place, a transition or an arc now has Delete, a right click opens that menu, and Delete or Backspace does the same. One undo brings back everything that went with it.</li>
-<li>The entry in the menu at the top right is now called "Delete process", because it deletes the whole process.</li>
-<li><strong>Games:</strong> Delete or Backspace empties the numbers of the selected outcome.</li>
-</ul>
-<h2>Smaller corrections</h2>
-<ul>
-<li>The folder map moves when you scroll straight up or down on a trackpad or a Magic Mouse.</li>
+<li><strong>A shared idea can have a name in Korean, Japanese or any other script.</strong> Before, such a name was dropped without a word, and on a variable that already shared an idea it took that connection away.</li>
+<li>A name that worked before keeps its connections.</li>
+<li>A name made only of signs, like "!!!", is refused and changes nothing. To take a connection away, press "Unlink".</li>
 </ul>
 <h2>For scripts and agents</h2>
 <ul>
-<li>Without a license, MCP now lists the commands for Process (not on Linux), agent-based modeling and the document pipeline: 36 more on a Mac. <code>LOOPY_PETRI=0</code>, <code>LOOPY_ABM=0</code> and <code>LOOPY_INGEST=0</code> still take a whole group away.</li>
-<li><code>abm-set-uncertainty</code> takes <code>grounding</code>, <code>held-out</code>, <code>loss</code> and <code>alternatives</code> over MCP. Before, it refused them in the form that the tool list asked for.</li>
-<li><code>abm-run</code> has no upper limit for the size of a study: a very large population, horizon or number of repetitions can fill the memory.</li>
+<li><code>--shared</code> with a name that has no letter from a to z and no digit now gives a key like <code>idea-817d68fde8418413891b</code>, always the same one for the same name. Every other name gives the key it gave before.</li>
+<li><code>--shared</code> with only signs is an error, and nothing is changed. Before, it took the key away. An empty value still does.</li>
+<li>3.21.0 and older versions read the new keys; they show the key where 3.22.0 shows the name.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.21.0/neoloopy-macos.zip" sparkle:edSignature="XlRpO5xlOOix+7DTNZ2SsgHlQBfxEumq5szPAnxV98QcmP92jvqbSzKuREvY15AHNhAJdgB4sZhWNjkw9pIXDw==" sparkle:os="macos" length="108685729" type="application/octet-stream"/>
+      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.22.0/neoloopy-macos.zip" sparkle:edSignature="TEvuXoECgJU/n9fjJZx+Fc+TjhURciehrPaQ4tk4wojl2VfqLHpC7HorzaXHLgVv5G1CNhQ0mJG0BT1UyN9BAw==" sparkle:os="macos" length="109802389" type="application/octet-stream"/>
     </item>
     <item>
       <title>Version 3.5.0</title>
