@@ -5,55 +5,28 @@
     <description>Most recent neoloopy updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.22.0</title>
-      <sparkle:version>85</sparkle:version>
-      <sparkle:shortVersionString>3.22.0</sparkle:shortVersionString>
-      <pubDate>Wed, 30 Dec 2026 12:46:24 -0000</pubDate>
-      <description><![CDATA[<h1>neoloopy 3.22.0 (build 85)</h1>
-<p>See which ideas your models share, try changes before you save them, and always find the way back.</p>
+      <title>Version 3.22.1</title>
+      <sparkle:version>86</sparkle:version>
+      <sparkle:shortVersionString>3.22.1</sparkle:shortVersionString>
+      <pubDate>Fri, 01 Jan 2027 07:01:28 -0000</pubDate>
+      <description><![CDATA[<h1>neoloopy 3.22.1 (build 86)</h1>
+<p>The search bar above your models lets go of the keyboard, and the Linux app gets the map and preview tools of 3.22.0.</p>
 <h2>Scope</h2>
 <ul>
 <li><strong>macOS, iOS, Android and Linux.</strong> The macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, the Android app as a direct <code>.apk</code>, and the Linux x64 app as an AppImage and a tarball. Windows stays at 3.5.0.</li>
 <li>Linux still has no Process and no Games, and Android has no Games.</li>
 </ul>
-<h2>Vault map</h2>
+<h2>iPhone, iPad and Android</h2>
 <ul>
-<li><strong>A map that neoloopy draws from your models.</strong> It shows which ideas the models share. A Graph stays what it was: something you draw yourself.</li>
-<li>It stands above the list of models. Choose a circle to read what it means and where it is used, go on to what is connected, and open a model from there.</li>
-<li>"Same idea as…" says that two variables mean the same, and "New idea" makes one. Undo and redo work here too.</li>
-<li>The map holds the variables that already share an idea. In a model, "Link concept…" in a variable's menu gives it one.</li>
+<li><strong>The keyboard goes down and stays down.</strong> In the list of models the search bar kept the keyboard: a tap on the list did not close it, and it came up again when you came back from a model. Now the search bar gets the keyboard only when you tap it.</li>
+<li>A button at the end of the search bar hides the keyboard. What you typed stays, and so does the list it found.</li>
+<li>Touching or scrolling the list hides the keyboard too.</li>
 </ul>
-<h2>Preview changes</h2>
+<h2>Linux</h2>
 <ul>
-<li><strong>Change a model without touching the saved one.</strong> Turn on "Preview changes" in Insights and draw on. "See what changes" says in a few sentences what was added, changed or removed, and which feedback loops appear or go. Then save the changes or drop the draft.</li>
-<li>If the saved model changes meanwhile, on another device or in another app, neoloopy says so and merges nothing by itself.</li>
-<li>Some things are not part of a draft, such as publishing or linking a variable to a shared idea. neoloopy says so when you try.</li>
-</ul>
-<h2>Find connected</h2>
-<ul>
-<li>In a Graph, choose an idea and press "Find connected". Only what is linked to it stays, up to three steps away. Narrow it by direction, steps, kind or category, and press Exit to have everything back where it was.</li>
-</ul>
-<h2>The way back</h2>
-<ul>
-<li><strong>Back is one step, to where you came from.</strong> Before, the arrow in a model always went to the list of models, also when you had come from a Graph or from another model.</li>
-<li>The place is as you left it: the chosen item, the zoom and the search are still there.</li>
-<li>The arrow says where it leads. From two steps on, the house beside it goes to the list of models at once.</li>
-<li>Cmd+[ goes back on a Mac, Alt+Left on Linux.</li>
-<li>Panels that come up from below have a cross to close them.</li>
-</ul>
-<h2>Ideas in any script</h2>
-<ul>
-<li><strong>A shared idea can have a name in Korean, Japanese or any other script.</strong> Before, such a name was dropped without a word, and on a variable that already shared an idea it took that connection away.</li>
-<li>A name that worked before keeps its connections.</li>
-<li>A name made only of signs, like "!!!", is refused and changes nothing. To take a connection away, press "Unlink".</li>
-</ul>
-<h2>For scripts and agents</h2>
-<ul>
-<li><code>--shared</code> with a name that has no letter from a to z and no digit now gives a key like <code>idea-817d68fde8418413891b</code>, always the same one for the same name. Every other name gives the key it gave before.</li>
-<li><code>--shared</code> with only signs is an error, and nothing is changed. Before, it took the key away. An empty value still does.</li>
-<li>3.21.0 and older versions read the new keys; they show the key where 3.22.0 shows the name.</li>
+<li><strong>Vault map, Preview changes and Find connected are in the Linux app now.</strong> In 3.22.0 they were missing there. What they do is in the notes of 3.22.0.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.22.0/neoloopy-macos.zip" sparkle:edSignature="TEvuXoECgJU/n9fjJZx+Fc+TjhURciehrPaQ4tk4wojl2VfqLHpC7HorzaXHLgVv5G1CNhQ0mJG0BT1UyN9BAw==" sparkle:os="macos" length="109802389" type="application/octet-stream"/>
+      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.22.1/neoloopy-macos.zip" sparkle:edSignature="K1QCFJ8Cd3vU4zHd02QS1iU4KAMb2GDSHczzmlaYm3UBtvbVahuRZ4z701e6OWIr79NoluECmqIxpkWX4zrjCQ==" sparkle:os="macos" length="109809002" type="application/octet-stream"/>
     </item>
     <item>
       <title>Version 3.5.0</title>
