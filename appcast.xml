@@ -5,28 +5,39 @@
     <description>Most recent neoloopy updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.22.1</title>
-      <sparkle:version>86</sparkle:version>
-      <sparkle:shortVersionString>3.22.1</sparkle:shortVersionString>
-      <pubDate>Fri, 01 Jan 2027 07:01:28 -0000</pubDate>
-      <description><![CDATA[<h1>neoloopy 3.22.1 (build 86)</h1>
-<p>The search bar above your models lets go of the keyboard, and the Linux app gets the map and preview tools of 3.22.0.</p>
+      <title>Version 3.22.2</title>
+      <sparkle:version>87</sparkle:version>
+      <sparkle:shortVersionString>3.22.2</sparkle:shortVersionString>
+      <pubDate>Sat, 02 Jan 2027 04:50:58 -0000</pubDate>
+      <description><![CDATA[<h1>neoloopy 3.22.2 (build 87)</h1>
+<p>One odd file in a vault no longer blocks Engage or hides your games, and the other search fields let go of the keyboard.</p>
 <h2>Scope</h2>
 <ul>
 <li><strong>macOS, iOS, Android and Linux.</strong> The macOS app (DMG and Sparkle update) with the embedded <code>neoloopy</code> CLI and MCP server, the iOS app for iPhone and iPad, the Android app as a direct <code>.apk</code>, and the Linux x64 app as an AppImage and a tarball. Windows stays at 3.5.0.</li>
 <li>Linux still has no Process and no Games, and Android has no Games.</li>
 </ul>
+<h2>Engage</h2>
+<ul>
+<li><strong>The Engage button in the list of models works whatever one old record looks like.</strong> A single Engage record that was damaged or belonged to another model made the button answer with an error for the whole vault. Such a record is now passed over, and an unfinished guided build is still offered first.</li>
+</ul>
+<h2>Games</h2>
+<ul>
+<li><strong>Every good game is in the list.</strong> An ordinary note with a question mark or another special character in its name could hide all games, and refuse a new one. It no longer does.</li>
+<li>A game file that cannot be used stays in the list as read-only, and does not take the others with it.</li>
+</ul>
 <h2>iPhone, iPad and Android</h2>
 <ul>
-<li><strong>The keyboard goes down and stays down.</strong> In the list of models the search bar kept the keyboard: a tap on the list did not close it, and it came up again when you came back from a model. Now the search bar gets the keyboard only when you tap it.</li>
-<li>A button at the end of the search bar hides the keyboard. What you typed stays, and so does the list it found.</li>
-<li>Touching or scrolling the list hides the keyboard too.</li>
+<li><strong>The keyboard goes down and stays down in the other search fields too:</strong> in a Graph, the Vault map, the dictionary and the glossary. A button at the end of the field hides the keyboard, and so does touching anything beside it. What you typed stays.</li>
 </ul>
-<h2>Linux</h2>
+<h2>Mac</h2>
 <ul>
-<li><strong>Vault map, Preview changes and Find connected are in the Linux app now.</strong> In 3.22.0 they were missing there. What they do is in the notes of 3.22.0.</li>
+<li>In the reference search of a Graph, Tab moves on past the search field.</li>
+</ul>
+<h2>For agents and the command line</h2>
+<ul>
+<li><code>engage-list</code> and <code>systems</code> go on past one file they cannot read and name it, and <code>game-list</code> names a game file it cannot use.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.22.1/neoloopy-macos.zip" sparkle:edSignature="K1QCFJ8Cd3vU4zHd02QS1iU4KAMb2GDSHczzmlaYm3UBtvbVahuRZ4z701e6OWIr79NoluECmqIxpkWX4zrjCQ==" sparkle:os="macos" length="109809002" type="application/octet-stream"/>
+      <enclosure url="https://github.com/frozenabe/neoloopy-downloads/releases/download/v3.22.2/neoloopy-macos.zip" sparkle:edSignature="6lDAV+cztXC7+Pth9VzkNOfq2VCUM8XNtmayfpnczyuPwhMTH2lsnjnRKlESrX/TxnPDRXF6HeHTqgMCTigfDQ==" sparkle:os="macos" length="109853264" type="application/octet-stream"/>
     </item>
     <item>
       <title>Version 3.5.0</title>
